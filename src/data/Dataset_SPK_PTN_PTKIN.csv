@@ -1,0 +1,82 @@
+﻿DATASET PERGURUAN TINGGI NEGERI (PTN) & PTKIN DI INDONESIA,,,,,,,,
+Nama Perguruan Tinggi,"Jenis
+PT",Kota,Provinsi,"C1 - Akreditasi
+(BAN-PT)","C2 - Prodi
+Unggul*","C3 - UKT Tertinggi
+(Rp/Semester)","C4 - Biaya Hidup
+(Rp/Bulan)**","C5 - Jenis
+Beasiswa"
+Universitas Indonesia,PTN,Depok,Jawa Barat,Unggul,68,"20,000,000","4,000,000",12
+Universitas Gadjah Mada,PTN,Sleman,D.I. Yogyakarta,Unggul,75,"24,700,000","2,800,000",14
+Institut Teknologi Bandung,PTN,Bandung,Jawa Barat,Unggul,58,"14,500,000","3,000,000",11
+Institut Pertanian Bogor,PTN,Bogor,Jawa Barat,Unggul,45,"12,000,000","2,400,000",13
+Institut Teknologi Sepuluh Nopember,PTN,Surabaya,Jawa Timur,Unggul,35,"7,500,000","3,000,000",10
+Universitas Airlangga,PTN,Surabaya,Jawa Timur,Unggul,50,"25,000,000","3,000,000",12
+Universitas Diponegoro,PTN,Semarang,Jawa Tengah,Unggul,42,"22,000,000","2,400,000",10
+Universitas Brawijaya,PTN,Malang,Jawa Timur,Unggul,55,"33,700,000","2,300,000",11
+Universitas Padjadjaran,PTN,Jatinangor,Jawa Barat,Unggul,48,"24,000,000","2,500,000",10
+Universitas Hasanuddin,PTN,Makassar,Sulawesi Selatan,Unggul,38,"41,120,000","2,600,000",9
+Universitas Sebelas Maret,PTN,Surakarta,Jawa Tengah,Unggul,40,"21,815,000","2,000,000",9
+Universitas Sumatera Utara,PTN,Medan,Sumatera Utara,Unggul,32,"32,000,000","2,500,000",8
+Universitas Andalas,PTN,Padang,Sumatera Barat,Unggul,28,"14,500,000","2,000,000",8
+Universitas Sriwijaya,PTN,Palembang,Sumatera Selatan,Unggul,25,"20,000,000","2,000,000",8
+Universitas Syiah Kuala,PTN,Banda Aceh,Aceh,Unggul,25,"21,000,000","1,900,000",7
+Universitas Sam Ratulangi,PTN,Manado,Sulawesi Utara,Unggul,20,"12,000,000","2,200,000",7
+Universitas Udayana,PTN,Denpasar,Bali,Unggul,28,"18,000,000","3,000,000",8
+Universitas Negeri Yogyakarta,PTN,Sleman,D.I. Yogyakarta,Unggul,28,"10,000,000","2,400,000",9
+Universitas Negeri Malang,PTN,Malang,Jawa Timur,Unggul,32,"9,000,000","2,100,000",8
+Universitas Negeri Semarang,PTN,Semarang,Jawa Tengah,Unggul,28,"8,500,000","2,100,000",8
+Universitas Negeri Surabaya,PTN,Surabaya,Jawa Timur,Unggul,25,"8,000,000","2,600,000",8
+Universitas Pendidikan Indonesia,PTN,Bandung,Jawa Barat,Unggul,28,"10,000,000","2,600,000",8
+Universitas Negeri Makassar,PTN,Makassar,Sulawesi Selatan,Unggul,22,"9,000,000","2,400,000",7
+Universitas Negeri Padang,PTN,Padang,Sumatera Barat,Unggul,20,"9,000,000","1,900,000",7
+Universitas Negeri Jakarta,PTN,Jakarta,D.K.I. Jakarta,Unggul,22,"15,000,000","4,000,000",7
+Universitas Lampung,PTN,Bandar Lampung,Lampung,Unggul,20,"12,000,000","2,000,000",6
+Universitas Jember,PTN,Jember,Jawa Timur,Unggul,22,"9,500,000","1,800,000",7
+Universitas Lambung Mangkurat,PTN,Banjarmasin,Kalimantan Selatan,Unggul,16,"9,000,000","1,800,000",6
+Universitas Mulawarman,PTN,Samarinda,Kalimantan Timur,Unggul,18,"9,000,000","2,200,000",6
+Universitas Tanjungpura,PTN,Pontianak,Kalimantan Barat,Unggul,15,"8,500,000","2,000,000",6
+Universitas Riau,PTN,Pekanbaru,Riau,Unggul,16,"9,000,000","2,200,000",6
+Universitas Mataram,PTN,Mataram,Nusa Tenggara Barat,Unggul,15,"8,000,000","1,900,000",6
+Universitas Jenderal Soedirman,PTN,Purwokerto,Jawa Tengah,Unggul,20,"33,500,000","1,900,000",7
+Universitas Bengkulu,PTN,Bengkulu,Bengkulu,Unggul,12,"8,000,000","1,700,000",5
+Universitas Jambi,PTN,Jambi,Jambi,Unggul,12,"8,000,000","1,900,000",5
+Universitas Halu Oleo,PTN,Kendari,Sulawesi Tenggara,Unggul,12,"7,500,000","1,800,000",5
+UPN Veteran Jawa Timur,PTN,Surabaya,Jawa Timur,Unggul,14,"9,000,000","2,600,000",6
+Universitas Trunodjoyo Madura,PTN,Bangkalan,Jawa Timur,Unggul,13,"3,000,000","1,500,000",13
+Universitas Cenderawasih,PTN,Jayapura,Papua,Baik,6,"5,500,000","3,000,000",5
+Universitas Negeri Gorontalo,PTN,Gorontalo,Gorontalo,Unggul,10,"6,000,000","1,700,000",5
+Universitas Borneo Tarakan,PTN,Tarakan,Kalimantan Utara,Baik Sekali,6,"6,000,000","2,100,000",4
+UIN Syarif Hidayatullah Jakarta,PTKIN,Tangerang Selatan,Banten,Unggul,22,"9,500,000","3,500,000",10
+UIN Sunan Kalijaga Yogyakarta,PTKIN,Sleman,D.I. Yogyakarta,Unggul,18,"8,500,000","2,400,000",9
+UIN Maulana Malik Ibrahim Malang,PTKIN,Malang,Jawa Timur,Unggul,16,"8,500,000","2,100,000",8
+UIN Sunan Ampel Surabaya,PTKIN,Surabaya,Jawa Timur,Unggul,20,"7,500,000","2,600,000",9
+UIN Sunan Gunung Djati Bandung,PTKIN,Bandung,Jawa Barat,Unggul,16,"8,000,000","2,600,000",7
+UIN Alauddin Makassar,PTKIN,Makassar,Sulawesi Selatan,Unggul,14,"7,500,000","2,400,000",7
+UIN Ar-Raniry Banda Aceh,PTKIN,Banda Aceh,Aceh,Unggul,12,"6,000,000","1,900,000",7
+UIN Raden Fatah Palembang,PTKIN,Palembang,Sumatera Selatan,Unggul,12,"6,000,000","2,000,000",7
+UIN Raden Intan Lampung,PTKIN,Bandar Lampung,Lampung,Unggul,10,"6,000,000","2,000,000",6
+UIN Raden Mas Said Surakarta,PTKIN,Sukoharjo,Jawa Tengah,Unggul,10,"6,500,000","1,800,000",6
+UIN Walisongo Semarang,PTKIN,Semarang,Jawa Tengah,Unggul,12,"6,500,000","2,100,000",7
+UIN Sultan Syarif Kasim Riau,PTKIN,Pekanbaru,Riau,Unggul,12,"6,500,000","2,200,000",6
+UIN Antasari Banjarmasin,PTKIN,Banjarmasin,Kalimantan Selatan,Unggul,10,"5,500,000","1,900,000",6
+UIN Sumatera Utara Medan,PTKIN,Medan,Sumatera Utara,Unggul,10,"6,000,000","2,400,000",6
+UIN Imam Bonjol Padang,PTKIN,Padang,Sumatera Barat,Unggul,9,"5,500,000","1,900,000",6
+UIN Sultan Aji Muhammad Idris Samarinda,PTKIN,Samarinda,Kalimantan Timur,Unggul,8,"5,500,000","2,200,000",5
+UIN Mataram,PTKIN,Mataram,Nusa Tenggara Barat,Unggul,8,"5,000,000","1,800,000",6
+UIN Sayyid Ali Rahmatullah Tulungagung,PTKIN,Tulungagung,Jawa Timur,Unggul,10,"5,500,000","1,600,000",6
+UIN Prof. K.H. Saifuddin Zuhri Purwokerto,PTKIN,Purwokerto,Jawa Tengah,Unggul,10,"5,500,000","1,800,000",6
+UIN K.H. Abdurrahman Wahid Pekalongan,PTKIN,Pekalongan,Jawa Tengah,Unggul,8,"5,000,000","1,700,000",5
+UIN Siber Syekh Nurjati Cirebon,PTKIN,Cirebon,Jawa Barat,Unggul,6,"4,500,000","1,900,000",5
+UIN Salatiga,PTKIN,Salatiga,Jawa Tengah,Unggul,8,"5,000,000","1,800,000",6
+UIN Datokarama Palu,PTKIN,Palu,Sulawesi Tengah,Baik Sekali,6,"4,500,000","1,800,000",5
+UIN Mahmud Yunus Batusangkar,PTKIN,Batusangkar,Sumatera Barat,Unggul,7,"4,500,000","1,600,000",5
+UIN Sulthan Thaha Saifuddin Jambi,PTKIN,Jambi,Jambi,Unggul,8,"5,000,000","1,900,000",5
+UIN Sjech M. Djamil Djambek Bukittinggi,PTKIN,Bukittinggi,Sumatera Barat,Unggul,7,"5,000,000","1,700,000",5
+UIN Syekh Wasil Kediri,PTKIN,Kediri,Jawa Timur,Unggul,11,"4,000,000","1,700,000",5
+UIN Kiai Ageng Muhammad Besari Ponorogo,PTKIN,Ponorogo,Jawa Timur,Baik Sekali,5,"4,000,000","1,600,000",5
+UIN Palopo,PTKIN,Palopo,Sulawesi Selatan,Baik Sekali,5,"3,500,000","1,600,000",4
+IAIN Manado,PTKIN,Manado,Sulawesi Utara,Unggul,6,"4,500,000","2,100,000",5
+IAIN Pontianak,PTKIN,Pontianak,Kalimantan Barat,Baik,5,"4,000,000","2,000,000",5
+IAIN Parepare,PTKIN,Parepare,Sulawesi Selatan,Baik,5,"3,500,000","1,600,000",4
+IAIN Ternate,PTKIN,Ternate,Maluku Utara,Baik,4,"3,500,000","1,900,000",4
