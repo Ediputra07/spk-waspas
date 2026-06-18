@@ -8,6 +8,12 @@ export interface Criteria {
   tipe: CriterionType
   /** 1 = paling penting (dasar ROC). Harus unik 1..n. */
   prioritas: number
+  /**
+   * Opsional: pemetaan label kualitatif → angka (mis. Akreditasi:
+   * { Unggul: 3, 'Baik Sekali': 2, Baik: 1 }). Bila ada, UI menampilkan
+   * Select berlabel tetapi menyimpan angka. Tanpa scale → input number biasa.
+   */
+  scale?: Record<string, number>
 }
 
 export interface Alternative {

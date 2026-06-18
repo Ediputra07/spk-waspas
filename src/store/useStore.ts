@@ -29,6 +29,16 @@ interface State {
   removeCriteria: (id: string) => void
   moveCriteria: (fromIndex: number, toIndex: number) => void
 
+  // Data: alternatif & nilai (Score).
+  addAlternative: () => void
+  updateAlternative: (id: string, patch: Partial<Pick<Alternative, 'nama' | 'jenis'>>) => void
+  removeAlternative: (id: string) => void
+  setScore: (alternativeId: string, criteriaId: string, nilai: number) => void
+  /** Ganti seluruh alternatif & nilai (mis. hasil import "Ganti semua"). */
+  replaceData: (alternatives: Alternative[], scores: Score[]) => void
+  /** Tambahkan alternatif & nilai ke data yang ada (import "Tambah"). */
+  appendData: (alternatives: Alternative[], scores: Score[]) => void
+
   runProses: () => void
   reset: () => void
 }
@@ -90,6 +100,54 @@ export const useStore = create<State>()(
           next.splice(toIndex, 0, moved)
           return { criteria: renumber(next), ...invalidate }
         }),
+
+      addAlternative: () =>
+        set((s) => {
+          const id = `alt-${Date.now().toString(36)}`
+          const alternatives = [...s.alternatives, { id, nama: '', jenis: 'PTN' }]
+          // Tambah alternatif = 1 Score per kriteria (default 1, harus > 0).
+          const scores = [
+            ...s.scores,
+            ...s.criteria.map((c) => ({ alternativeId: id, criteriaId: c.id, nilai: 1 })),
+          ]
+          return { alternatives, scores, ...invalidate }
+        }),
+
+      updateAlternative: (id, patch) =>
+        set((s) => ({
+          alternatives: s.alternatives.map((a) => (a.id === id ? { ...a, ...patch } : a)),
+          ...invalidate,
+        })),
+
+      removeAlternative: (id) =>
+        set((s) => ({
+          alternatives: s.alternatives.filter((a) => a.id !== id),
+          scores: s.scores.filter((sc) => sc.alternativeId !== id),
+          ...invalidate,
+        })),
+
+      setScore: (alternativeId, criteriaId, nilai) =>
+        set((s) => {
+          let found = false
+          const scores = s.scores.map((sc) => {
+            if (sc.alternativeId === alternativeId && sc.criteriaId === criteriaId) {
+              found = true
+              return { ...sc, nilai }
+            }
+            return sc
+          })
+          if (!found) scores.push({ alternativeId, criteriaId, nilai })
+          return { scores, ...invalidate }
+        }),
+
+      replaceData: (alternatives, scores) => set({ alternatives, scores, ...invalidate }),
+
+      appendData: (alternatives, scores) =>
+        set((s) => ({
+          alternatives: [...s.alternatives, ...alternatives],
+          scores: [...s.scores, ...scores],
+          ...invalidate,
+        })),
 
       runProses: () => {
         const s = get()

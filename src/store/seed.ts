@@ -1,5 +1,5 @@
 import datasetRaw from '@/data/DATA_SPK_V4_2026.csv?raw'
-import { parseDataset } from '@/lib/csv'
+import { AKREDITASI, parseDataset } from '@/lib/csv'
 import type { Alternative, Criteria, Score } from './types'
 
 /**
@@ -8,7 +8,7 @@ import type { Alternative, Criteria, Score } from './types'
  * Prioritas: C1 > C2 > C4 > C3 > C5.
  */
 export const SEED_CRITERIA: Criteria[] = [
-  { id: 'C1', nama: 'Akreditasi PT', tipe: 'benefit', prioritas: 1 },
+  { id: 'C1', nama: 'Akreditasi PT', tipe: 'benefit', prioritas: 1, scale: AKREDITASI },
   { id: 'C2', nama: 'Prodi Unggul', tipe: 'benefit', prioritas: 2 },
   { id: 'C4', nama: 'Biaya Hidup', tipe: 'cost', prioritas: 3 },
   { id: 'C3', nama: 'UKT Tertinggi', tipe: 'cost', prioritas: 4 },

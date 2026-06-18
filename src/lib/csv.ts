@@ -24,24 +24,28 @@ export interface DatasetRow {
   values: Record<string, number>
 }
 
-function stripBom(text: string): string {
+export function stripBom(text: string): string {
   return text.charCodeAt(0) === 0xfeff ? text.slice(1) : text
 }
 
 /** Ratakan newline/spasi ganda agar nama kolom multi-baris bisa dicocokkan. */
-function normalizeHeader(raw: string): string {
+export function normalizeHeader(raw: string): string {
   return raw.replace(/\s+/g, ' ').trim()
 }
 
 /** "20,000,000" → 20000000 */
-function parseNumber(raw: string): number {
-  return Number(raw.replace(/[,\s]/g, ''))
+export function parseNumber(raw: string): number {
+  return Number(String(raw).replace(/[,\s]/g, ''))
+}
+
+/** Pecah teks CSV (handle BOM + header multi-baris) menjadi array-of-arrays. */
+export function splitCsv(rawText: string): string[][] {
+  const parsed = Papa.parse<string[]>(stripBom(rawText), { skipEmptyLines: true })
+  return parsed.data
 }
 
 export function parseDataset(rawText: string): DatasetRow[] {
-  const raw = stripBom(rawText)
-  const parsed = Papa.parse<string[]>(raw, { skipEmptyLines: true })
-  const rows = parsed.data
+  const rows = splitCsv(rawText)
   if (rows.length < 2) throw new Error('CSV kosong / tidak ada baris data.')
 
   const header = rows[0].map(normalizeHeader)

@@ -1,6 +1,8 @@
 import { Stepper } from '@/components/Stepper'
 import { StepKriteria } from '@/pages/StepKriteria'
 import { StepBobotRoc } from '@/pages/StepBobotRoc'
+import { StepData } from '@/pages/StepData'
+import { StepProses } from '@/pages/StepProses'
 import { Button } from '@/components/ui/button'
 import { useStore } from '@/store/useStore'
 
@@ -16,7 +18,6 @@ function Placeholder({ judul }: { judul: string }) {
 export default function App() {
   const step = useStore((s) => s.step)
   const reset = useStore((s) => s.reset)
-  const nAlt = useStore((s) => s.alternatives.length)
 
   return (
     <div className="mx-auto min-h-screen max-w-5xl px-4 py-8">
@@ -47,8 +48,8 @@ export default function App() {
       <main className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         {step === 0 && <StepKriteria />}
         {step === 1 && <StepBobotRoc />}
-        {step === 2 && <Placeholder judul={`Langkah 3 — Data (${nAlt} alternatif tersimpan)`} />}
-        {step === 3 && <Placeholder judul="Langkah 4 — Proses" />}
+        {step === 2 && <StepData />}
+        {step === 3 && <StepProses />}
         {step === 4 && <Placeholder judul="Langkah 5 — Hasil" />}
       </main>
 
