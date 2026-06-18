@@ -3,17 +3,9 @@ import { StepKriteria } from '@/pages/StepKriteria'
 import { StepBobotRoc } from '@/pages/StepBobotRoc'
 import { StepData } from '@/pages/StepData'
 import { StepProses } from '@/pages/StepProses'
+import { StepHasil } from '@/pages/StepHasil'
 import { Button } from '@/components/ui/button'
 import { useStore } from '@/store/useStore'
-
-function Placeholder({ judul }: { judul: string }) {
-  return (
-    <div className="rounded-md border border-dashed border-slate-300 p-8 text-center text-slate-500">
-      <p className="font-medium text-slate-700">{judul}</p>
-      <p className="text-sm">Langkah ini dibuat pada commit berikutnya.</p>
-    </div>
-  )
-}
 
 export default function App() {
   const step = useStore((s) => s.step)
@@ -21,7 +13,7 @@ export default function App() {
 
   return (
     <div className="mx-auto min-h-screen max-w-5xl px-4 py-8">
-      <header className="mb-6 flex items-start justify-between gap-4">
+      <header className="no-print mb-6 flex items-start justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-slate-900">SPK WASPAS-ROC</h1>
           <p className="text-sm text-slate-500">
@@ -41,7 +33,7 @@ export default function App() {
         </Button>
       </header>
 
-      <div className="mb-6">
+      <div className="no-print mb-6">
         <Stepper />
       </div>
 
@@ -50,10 +42,10 @@ export default function App() {
         {step === 1 && <StepBobotRoc />}
         {step === 2 && <StepData />}
         {step === 3 && <StepProses />}
-        {step === 4 && <Placeholder judul="Langkah 5 — Hasil" />}
+        {step === 4 && <StepHasil />}
       </main>
 
-      <footer className="mt-6 text-center text-xs text-slate-400">
+      <footer className="no-print mt-6 text-center text-xs text-slate-400">
         Data tersimpan otomatis di browser (localStorage).
       </footer>
     </div>

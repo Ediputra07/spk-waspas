@@ -7,3 +7,24 @@
 body {
   margin: 0;
 }
+
+/* Mode cetak / "Export PDF" (window.print): ringkas — sembunyikan elemen non-esensial. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-area {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+  table {
+    font-size: 11px;
+  }
+  thead {
+    display: table-header-group; /* ulangi header tabel tiap halaman */
+  }
+  tr {
+    break-inside: avoid;
+  }
+}
