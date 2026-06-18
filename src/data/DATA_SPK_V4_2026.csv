@@ -1,7 +1,6 @@
-﻿DATASET PERGURUAN TINGGI NEGERI (PTN) & PTKIN DI INDONESIA,,,,,,,,
-Nama Perguruan Tinggi,"Jenis
+﻿Nama Perguruan Tinggi,"Jenis
 PT",Kota,Provinsi,"C1 - Akreditasi
-(BAN-PT)","C2 - Prodi
+Institusi (BAN-PT)","C2 - Prodi
 Unggul*","C3 - UKT Tertinggi
 (Rp/Semester)","C4 - Biaya Hidup
 (Rp/Bulan)**","C5 - Jenis
@@ -43,7 +42,7 @@ Universitas Bengkulu,PTN,Bengkulu,Bengkulu,Unggul,12,"8,000,000","1,700,000",5
 Universitas Jambi,PTN,Jambi,Jambi,Unggul,12,"8,000,000","1,900,000",5
 Universitas Halu Oleo,PTN,Kendari,Sulawesi Tenggara,Unggul,12,"7,500,000","1,800,000",5
 UPN Veteran Jawa Timur,PTN,Surabaya,Jawa Timur,Unggul,14,"9,000,000","2,600,000",6
-Universitas Trunodjoyo Madura,PTN,Bangkalan,Jawa Timur,Unggul,13,"3,000,000","1,500,000",13
+Universitas Trunodjoyo Madura,PTN,Bangkalan,Jawa Timur,Unggul,13,"7,000,000","1,500,000",13
 Universitas Cenderawasih,PTN,Jayapura,Papua,Baik,6,"5,500,000","3,000,000",5
 Universitas Negeri Gorontalo,PTN,Gorontalo,Gorontalo,Unggul,10,"6,000,000","1,700,000",5
 Universitas Borneo Tarakan,PTN,Tarakan,Kalimantan Utara,Baik Sekali,6,"6,000,000","2,100,000",4
@@ -69,6 +68,8 @@ UIN Prof. K.H. Saifuddin Zuhri Purwokerto,PTKIN,Purwokerto,Jawa Tengah,Unggul,10
 UIN K.H. Abdurrahman Wahid Pekalongan,PTKIN,Pekalongan,Jawa Tengah,Unggul,8,"5,000,000","1,700,000",5
 UIN Siber Syekh Nurjati Cirebon,PTKIN,Cirebon,Jawa Barat,Unggul,6,"4,500,000","1,900,000",5
 UIN Salatiga,PTKIN,Salatiga,Jawa Tengah,Unggul,8,"5,000,000","1,800,000",6
+UIN K.H. Achmad Siddiq Jember,PTKIN,Jember,Jawa Timur,Unggul,9,"5,000,000","1,700,000",5
+UIN Sultan Maulana Hasanuddin Banten,PTKIN,Serang,Banten,Unggul,8,"5,000,000","1,800,000",5
 UIN Datokarama Palu,PTKIN,Palu,Sulawesi Tengah,Baik Sekali,6,"4,500,000","1,800,000",5
 UIN Mahmud Yunus Batusangkar,PTKIN,Batusangkar,Sumatera Barat,Unggul,7,"4,500,000","1,600,000",5
 UIN Sulthan Thaha Saifuddin Jambi,PTKIN,Jambi,Jambi,Unggul,8,"5,000,000","1,900,000",5

@@ -103,26 +103,31 @@ Ranking: Q tertinggi = terbaik (rank 1).
 
 ## Kriteria penerimaan (uji engine terhadap ground truth)
 
-Dataset uji: 75 PT, 5 kriteria. Prioritas & bobot target (HARUS match):
+Dataset uji: `src/data/DATA_SPK_V4_2026.csv` (76 PT, 5 kriteria).
+Catatan data: skala Akreditasi C1 = Unggul→3, Baik Sekali→2, Baik→1.
+UKT (C3) Universitas Trunodjoyo Madura = 7.000.000 (mempengaruhi nilai Q —
+ground truth di bawah terikat nilai ini).
+
+Prioritas & bobot target (HARUS match):
 
 | Kode | Kriteria        | Tipe    | Prioritas | Bobot target |
 |------|-----------------|---------|-----------|--------------|
 | C1   | Akreditasi PT   | benefit | 1         | 0.4567       |
 | C2   | Prodi Unggul    | benefit | 2         | 0.2567       |
-| C5   | Jenis Beasiswa  | benefit | 3         | 0.1567       |
+| C4   | Biaya Hidup     | cost    | 3         | 0.1567       |
 | C3   | UKT Tertinggi   | cost    | 4         | 0.0900       |
-| C4   | Biaya Hidup     | cost    | 5         | 0.0400       |
+| C5   | Jenis Beasiswa  | benefit | 5         | 0.0400       |
 
-Top-3 ranking hasil WASPAS (HARUS match, toleransi ±0.0005):
+Top-3 ranking hasil WASPAS (λ=0.5, HARUS match, toleransi ±0.0005):
 
 | Rank | Alternatif                  | Q       |
 |------|-----------------------------|---------|
-| 1    | Universitas Gadjah Mada     | 0.8596  |
-| 2    | Universitas Indonesia       | 0.8073  |
-| 3    | Institut Pertanian Bogor    | 0.7829  |
+| 1    | Universitas Gadjah Mada     | 0.8053  |
+| 2    | Institut Teknologi Bandung  | 0.7593  |
+| 3    | Universitas Indonesia       | 0.7543  |
 
-Test dianggap PASS jika bobot ROC dan Top-3 di atas tercapai dari
-`src/data/Dataset_SPK_PTN_PTKIN_v4_UPDATED.csv`.
+Anchor test = bobot ROC + URUTAN ranking. Nilai Q ikut diuji tapi terikat
+dataset (mis. UTM UKT=7jt) dan akan berubah bila data diubah.
 
 ## Alur UI (stepper 5 langkah)
 
